@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#020307">
+<title>After the End · 终章之后</title>
+<style>
+:root{color-scheme:dark;background:#020307;color:#f3f5ff}
+body{margin:0;min-height:100vh;min-height:100svh;display:grid;place-items:center;text-align:center;font-family:Georgia,"Times New Roman","Songti SC",SimSun,serif}
+canvas{position:fixed;inset:0;width:100%;height:100%;pointer-events:none}
+main{position:relative;padding:24px 0;text-shadow:0 0 24px #020307}
+h1{margin:0;font-size:clamp(32px,min(10.6vw,11vh),96px);line-height:1.12;font-weight:400;letter-spacing:.031em;text-shadow:0 0 32px #a0bbff30}
+strong{display:block;font-size:clamp(17px,2vw,24px);letter-spacing:.5em;text-indent:.5em;margin-top:1em;color:#d0dbef}
+p{margin:clamp(32px,7vh,72px) 0 0;font-size:clamp(13px,3.95vw,19px);letter-spacing:.08em;color:#ccd1df}
+em{display:block;margin-top:1.85em;font-size:clamp(12px,3vw,15px);letter-spacing:.11em;color:#929db4}
+@media(max-height:500px){strong,em{margin-top:12px}p{margin-top:20px}}
+</style>
+<canvas aria-hidden="true"></canvas>
+<main>
+<h1 lang="en">After the End</h1>
+<strong>终章之后</strong>
+<p>故事结束之后，他们依然生活在那里。</p>
+<em>这个世界正在建造中……</em>
+</main>
+<script>
+const c=document.querySelector('canvas'),ctx=c.getContext('2d'),quiet=matchMedia('(prefers-reduced-motion: reduce)');
+const blue='#9ecaff',gold='#ffc593',ice='#cee5ff';
+// Approximate equatorial positions (RA in hours, declination in degrees).
+const stars=[
+[7.577,31.89,4,ice],[7.755,28.03,4,gold],[7.335,21.98,2,gold],[7.069,20.57,2],[6.629,16.4,3],[6.383,22.51,2,gold],[6.732,25.13,2],[7.185,30.25,2],[7.428,27.8,1],[6.248,22.51,1],[6.754,12.9,1],[7.301,16.54,2],
+[5.919,7.41,5,'#ff9d72'],[5.419,6.35,3],[5.586,9.93,2],[5.679,-1.94,3],[5.604,-1.2,3],[5.533,-.3,3],[5.243,-8.2,5],[5.796,-9.67,3],[5.59,-5.91,2],[5.588,-5.39,1],[5.59,-4.84,1],[4.83,6.96,1],[4.85,5.61,1],[4.91,2.44,2],[4.97,1.71,1],[6.039,9.65,1],[6.126,14.77,1],[6.199,14.21,1],[6.065,20.14,1]];
+let timer;
+function render(){
+ clearInterval(timer);
+ let w=innerWidth,h=innerHeight,d=Math.min(devicePixelRatio,2),seed=731;
+ c.width=w*d;c.height=h*d;ctx.scale(d,d);
+ const rand=()=> (seed=seed*16807%2147483647)/2147483647;
+ const a=Math.max(-.61,Math.min(.61,Math.atan(h/w)-.86)),cos=Math.cos(a),sin=Math.sin(a);
+ const points=stars.map(([ra,dec,r,color=blue])=>{
+ let x=(6.5-ra)*14.5,y=11-dec;
+ return [x*cos-y*sin,x*sin+y*cos,r,color]});
+ const scale=Math.min(w*.41/Math.max(...points.map(p=>Math.abs(p[0]))),h*.42/Math.max(...points.map(p=>Math.abs(p[1]))));
+ const field=document.createElement('canvas');field.width=c.width;field.height=c.height;
+ const b=field.getContext('2d');b.scale(d,d);
+ for(let i=0;i<Math.max(330,w*h/1250);i++){
+ let x=rand()*w,y=rand()*h,s=rand()>.92?2:1;
+ b.fillStyle=rand()>.25?ice:'#ffe3c8';
+ b.globalAlpha=(.09+.64*rand()**3)*Math.min(1,Math.hypot((x/w-.5)*3,(y/h-.5)*4));
+ b.fillRect(Math.round(x),Math.round(y),s,s)}
+ const unit=Math.max(1,Math.min(2,Math.round(Math.min(w,h)/420)));
+ const lights=points.map(([u,v,r,color])=>{
+ let x=Math.round(w/2+u*scale),y=Math.round(h/2+v*scale);
+ let fade=Math.min(1,Math.max(.12,(Math.hypot(u*scale/(Math.min(w*.46,335)),v*scale/165)-.68)*3));
+ return {x,y,r,color,fade,phase:rand()*6.28,speed:.55+rand()*.95}});
+ function frame(){
+ let t=quiet.matches?0:performance.now()/1000;
+ ctx.clearRect(0,0,w,h);ctx.drawImage(field,0,0,w,h);
+ for(const {x,y,r,color,fade,phase,speed} of lights){
+ const pulse=.55+.32*Math.sin(t*speed+phase)+.13*Math.sin(t*2.4+phase*5);
+ ctx.save();ctx.translate(x,y);ctx.scale(unit,unit);
+ const glow=ctx.createRadialGradient(0,0,0,0,0,r*3.9);
+ glow.addColorStop(0,color);glow.addColorStop(1,color+'00');
+ ctx.globalAlpha=fade*(.09+pulse*.23);ctx.fillStyle=glow;
+ ctx.fillRect(-r*4,-r*4,r*8,r*8);
+ ctx.fillStyle=color;
+ for(let k=1;k<r;k++){
+ ctx.globalAlpha=fade*(.35+.65*pulse)*(1-k/r)**.8;
+ for(const j of [-k,k]){ctx.fillRect(j,0,1,1);ctx.fillRect(0,j,1,1)}}
+ ctx.globalAlpha=fade*(.58+.42*pulse);
+ if(r>=4)ctx.fillRect(-1,-1,3,3);
+ ctx.fillStyle='#fff';ctx.fillRect(0,0,1,1);ctx.restore()}
+ }
+ frame();if(!quiet.matches&&!document.hidden)timer=setInterval(frame,65)
+}
+addEventListener('resize',render);quiet.addEventListener('change',render);document.addEventListener('visibilitychange',render);render();
+</script>
+</html>
