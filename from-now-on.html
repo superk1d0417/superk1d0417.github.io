@@ -346,4 +346,11 @@ function update(){
  clearTimeout(timer);timer=setTimeout(save,300)
 }
 addEventListener('scroll',update,{passive:true});addEventListener('resize',update);addEventListener('pagehide',save);update()
+</script><script>
+if('IntersectionObserver' in window && !navigator.connection?.saveData){
+ const ahead=new IntersectionObserver(entries=>{
+ for(const e of entries)if(e.isIntersecting){e.target.loading='eager';ahead.unobserve(e.target)}
+ },{rootMargin:'0px 0px 2500px 0px'});
+ document.querySelectorAll('figure img[loading="lazy"]').forEach(img=>ahead.observe(img))
+}
 </script></body></html>
