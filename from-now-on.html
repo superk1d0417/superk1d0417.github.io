@@ -1,0 +1,348 @@
+---
+layout: null
+permalink: /from-now-on/
+---
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>从现在起算 · 终章之后</title>
+<style>
+:root{color-scheme:dark;--bg:#0f1320;--paper:#161b2c;--ink:#e3e0dc;--title:#fcf0d8;--muted:#a8aec1;--rule:#ffffff1e;--gold:#efc38a;--accent:#dfb87517;--sky:#243352;--font:19px;--serif:Georgia,'Noto Serif CJK SC','Songti SC',STSong,SimSun,serif;scroll-padding-top:72px}
+:root.light{color-scheme:light;--bg:#f7f2e9;--paper:#fffaf2;--ink:#392f27;--title:#382b22;--muted:#716659;--gold:#885120;--rule:#47341325;--accent:#b3733418;--sky:#e6dace}
+*{box-sizing:border-box}
+:root{scroll-padding-top:0}
+section{scroll-margin-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 system-ui,'Microsoft YaHei',sans-serif}
+body:has(dialog[open]){overflow:hidden}
+a,button{display:inline-flex;justify-content:center;align-items:center;gap:.5em;color:inherit;cursor:pointer;font:inherit;background:none;border:none;min-height:44px;text-decoration:none;padding:0;touch-action:manipulation}
+:focus-visible{outline:2px solid var(--gold)}
+a:hover,button:hover{color:var(--gold)}
+.bar{position:fixed;inset:0 0 auto;z-index:2;background:var(--bg);border-bottom:1px solid var(--rule)}
+body{padding-top:64px}
+nav{margin:auto;max-width:1180px;display:flex;align-items:center;justify-content:space-between;gap:20px;height:64px;padding:0 4%}
+nav a{font:19px var(--serif);white-space:nowrap}
+nav a b{font:22px system-ui;color:var(--gold)}
+nav div{display:flex;gap:16px}nav button{min-width:40px}
+#now{flex:1;font-size:13px;color:var(--muted);text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#track{position:absolute;height:2px;bottom:-1px;background:var(--gold);width:0}
+header{text-align:center;padding:clamp(55px,9vh,110px) 16px 28px;background:radial-gradient(ellipse at 50% -45%,var(--sky),transparent 70%)}
+.label{letter-spacing:.22em;font:13px Georgia,serif;letter-spacing:.2em;color:var(--gold)}
+h1,h2,h3{font-family:var(--serif);color:var(--title);font-weight:500}
+h1{font-size:clamp(26px,6.8vw,51px);letter-spacing:.065em;margin:14px 0}
+header p{margin:0;color:var(--muted);font-size:13px;letter-spacing:.13em}
+#resume{color:var(--gold);border-bottom:1px solid var(--gold);font-size:14px;margin-top:14px}
+[hidden]{display:none!important}
+main{max-width:760px;padding:0 clamp(21px,4.8vw,40px);margin:auto}
+section{margin:0 0 68px;display:flow-root}
+section:before{content:'✦';color:var(--gold);display:block;text-align:center;margin:14px 0 25px}
+h2{font-size:clamp(22px,4vw,30px);text-align:center;margin:0 0 38px;letter-spacing:.08em;line-height:1.5}
+h2 small{color:var(--muted);font:14px/1.7 system-ui;display:block;margin-top:9px;letter-spacing:.06em}
+section p{font:var(--font)/2.02 var(--serif);margin:.73em 0;letter-spacing:.025em;line-break:strict;overflow-wrap:anywhere;text-align:justify;text-indent:2em}
+figure{margin:2em 0}img{display:block;width:100%;height:auto;border-radius:4px;cursor:zoom-in}
+figure button{display:block;width:100%}
+.end{margin:52px auto;color:var(--gold);text-align:center;font:17px var(--serif);letter-spacing:.25em}
+footer{padding:18px 0 76px;border-top:1px solid var(--rule);display:flex;justify-content:space-between}
+dialog{color:var(--ink);background:var(--paper);border:1px solid var(--rule);border-radius:12px;width:min(430px,92vw);max-height:80dvh;overscroll-behavior:contain;padding:0 22px 16px}
+dialog::backdrop{background:#040612b8;backdrop-filter:blur(4px)}
+dialog .title,.line{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.title{position:sticky;top:0;background:var(--paper);padding:6px 0;border-bottom:1px solid var(--rule)}
+.title button,#big button{width:44px;font-size:24px}
+h3{font-size:21px;margin:8px 0}
+#toc a{display:flex;justify-content:flex-start;gap:19px;padding:8px 12px;text-align:left;font-family:var(--serif);border-radius:6px}
+#toc a span{font:13px Georgia;color:var(--gold);letter-spacing:.1em}
+[aria-current]{background:var(--accent);color:var(--gold)}
+.line{padding:14px 0 0}.line>span{margin-right:auto}
+.line button{min-width:50px;padding:0 10px;border-radius:6px;background:var(--accent);color:var(--gold)}
+.line button:disabled{opacity:.35;cursor:default}
+#big{padding:0;width:min(94vw,1320px);max-height:95dvh;background:transparent;border:0}
+#big img{object-fit:contain;max-height:94dvh;cursor:zoom-out}
+#big button{background:#111b;color:white;position:absolute;top:10px;right:10px;border-radius:50%}
+@media(max-width:620px){nav{gap:8px;height:56px;font-size:14px}nav div{gap:8px}nav a span{display:none}nav a:after{content:'书架';font:14px system-ui}#now{font-size:12px}section p{line-height:1.96}section{margin-bottom:48px}header{padding-top:45px}}
+</style></head>
+<body id="top">
+<div class="bar"><nav><a href="../#novels" id="home" aria-label="返回书架"><b>‹</b><span>After the End</span></a><div id="now">从现在起算</div><div><button id="list" aria-label="章节目录">☷ 目录</button><button id="settings" aria-label="阅读设置">Aa</button></div></nav><div id="track"></div></div>
+<header><div class="label">AFTER THE END</div><h1>从现在起算</h1><p>SuperKid　·　全十七章</p><button hidden id="resume"></button></header>
+<main><section id="chapter-1"><h2>第一章　收音很好<small>四月上旬 · 开学第三天</small></h2>
+<p>“你想活出怎样的人生？”</p>
+<p>“我希望能充分利用大学四年，接触不同背景的人，找到自己擅长的领域。将来从事一份能为社会解决实际问题的工作，经济独立，有余力照顾家人。无论在什么环境里，都能做一个值得信赖、也能体谅别人处境的人。”</p>
+<p>十八岁的藤井澄香说到“家人”时，稍微放慢了一点。她知道这样听起来比较亲切。</p>
+<p>举着录音笔的学姐笑了。</p>
+<p>“真厉害。问了一上午，你是头一个连想都不用想就能回答的。”</p>
+<p>澄香也笑了，往旁边让开一步，好让下一位同学过来。耳机还戴在头上，线绷直了，把学姐手里的录音笔拽得一歪。</p>
+<p>四月，东京西郊一所私立大学的广播研究会在食堂门外摆了张桌子，给新生录一封四年后才拆的有声信。澄香刚领完入学资料，两只手都占着，只好低下头，等学姐替她摘耳机。她领到一张印着编号的浅蓝色卡片，背面可以写一句私下留给自己的话。她把卡片夹进学生手册，赶去替高中班主任拍一张能登在校报上的照片。</p>
+<p>拍照时，她给后面排队的一家三口让了位置，又替他们拍了两张合影。父亲在家庭群里收到女儿的独照，放大后发现她西装翻领上沾了一根浅色的线。母亲说，算啦，反正澄香站得直，怎么拍都好看。澄香还是回到校门口，重新排了一次队。</p>
+<figure><button><img src="../april-1.png" width="1216" height="832" loading="lazy" alt="插图 01 · 四月的校门"></button></figure>
+<p>晚上整理东西，她翻到蓝卡，随手写下“希望那时的你已经找到了”。写到这里，浴室的热水烧好了。她隔着门答应母亲马上就来，随后对着前半句想了一会儿。找到了什么呢？她试填了“目标”“方向”“适合自己的路”，每一个念起来都很顺口。</p>
+<p>最后她把那半句话擦掉了。明早第一节有英语分班考，她得早点睡。铅笔压得重，迎着灯，纸上还看得见一个浅浅的“你”。</p>
+</section>
+<section id="chapter-2"><h2>第二章　过街天桥下面<small>四月下旬 · 第一次等车</small></h2>
+<p>澄香读社会学部，英语分班进了最高一级。第一次基础演习课，老师让学生两人一组，选校区周边一处公共空间，连续观察六周，写一份关于人们怎么使用它的报告。澄香把备选地点按人流量列好，邻座的吉冈千夏正低头给帆布鞋换一根很长的红鞋带。两人被分到一起时，千夏举手问老师，等公交车算不算观察。</p>
+<p>她们选了南门外的巴士站。每周三下午四点半下课，千夏乘四点五十二分的车去舅舅家的照相馆打工。澄香回家要坐电车，走北门近得多，不过从南门绕一圈也只多走十二分钟。她愿意迁就同伴，况且千夏有个很充分的理由。</p>
+<p>站台边有一条只容两个人坐的长凳，正对着天桥楼梯。第一天，两人站在旁边足足十六分钟，数出三十一个等车的人，没人去坐。澄香推测是凳面落灰。千夏拿白手帕擦了一下，很干净。第二周来得早，她们决定亲自坐坐。不到三分钟，一群放学的小学生顺天桥跑下来，鞋底的细沙从镂空的铁阶上簌簌漏下来。</p>
+<p>千夏顶着满头沙子，仍在本子上端正地记了一行“十六时三十七分，晴，局部有土”。澄香一口茶呛进鼻子，笑得蹲到了地上。车来时千夏已经上了一只脚，又退回来，把她头顶的一小截枯草拿掉。</p>
+<p>那天回家，母亲照例问学校里有什么好玩的事。澄香讲到一半，发现要解释清楚那句话有多好笑，得先把千夏低头写字时那副极郑重的神气演一遍。她试了一下，母亲没笑，她自己又笑了半天。夜里她第一次点开千夏的头像，放大看了看。是一只趴在晒衣架上的塑料衣夹，嘴里还咬着半张洗衣标签。</p>
+</section>
+<section id="chapter-3"><h2>第三章　柠檬面包<small>五月 · 黄金周以后</small></h2>
+<p>站台对面有家面包店，下午四点半以后，剩下的几种甜面包两只卖三百日元。千夏常常赶不上晚饭，两人就合买一袋。第一次剩下栗子和柠檬两种口味，千夏想吃栗子，澄香说自己正好喜欢柠檬。第二次遇上同样的搭配，千夏很自然地把柠檬那只递给她。</p>
+<p>第三次，千夏特地拜托店员给她留了一个。澄香咬到发苦的糖渍柠檬皮，有点意外地意识到，照这样下去，她大概要吃四年的柠檬面包。</p>
+<p>她也没有多讨厌柠檬。麻烦在于，千夏替她留面包那一刻，她非常高兴。为着能再听一次“我就知道你要这个”，她把掉进纸袋里的碎皮也捡起来吃了。</p>
+<p>星期天，父亲带回来一盒切块蛋糕，照例把栗子蒙布朗留给了澄香。母亲说她六岁那年过生日，弟弟坐在宝宝椅里，哭着要吃白奶油。她拿小勺子把自己那份白的全刮给了弟弟，说自己只爱吃褐色的。往后每年过生日，父亲都记得买栗子的。</p>
+<p>澄香吃完蒙布朗，觉得挺好吃。究竟是从小就爱吃，还是吃了十二年才爱上，她怎么也记不起来。</p>
+<p>下个星期三，她提早去面包店，打算趁谁也不在，自己挑一次。面对整整三层货架，她在玻璃柜前站到身后的客人探头问她还排不排队。她让开了。最后买了一袋家里托她带的六片装吐司。</p>
+</section>
+<section id="chapter-4"><h2>第四章　空下来的一刻钟<small>六月上旬 · 报告交稿</small></h2>
+<p>六周观察结束，澄香负责整理数据，千夏画了站台的俯视图。她们发现，站牌挪到天桥下以后，等车的人仍沿用以前的排队位置。老乘客会在一块已经拆掉的广告牌前拐弯，新来的学生跟着拐，久而久之，空地中央便留下了一个很规矩的直角。她们为查清那块广告牌上原来写着什么，跑了两趟商店街，终于在理发店的周年纪念照里找到半个穿西装的河童。</p>
+<p>课堂发表很成功。老师尤其喜欢她们关于旧站牌的发现，建议把报告寄给校刊。澄香拿到两个人的第一份优评，下意识去看千夏。千夏在桌下伸出手，她以为要击掌，掌心拍下去，才发现对方只是想拿回自动铅笔。千夏把五指合了一下，夹住她的指尖，等老师叫下一组才松开。</p>
+<p>交稿后的第一个星期三，两人在南北门的岔路口互道再见。澄香提前十二分钟到了车站，刚好赶上一班以往只能隔着道口看它开走的快车。她有座位，书包里装着刚借的小说，冷气很足。车开出三站，她还停在借阅单夹着的那一页。</p>
+<p>第二周，她编了个理由，说要补拍一张雨天的长凳，跟千夏一起走到南门。那天东京晴得厉害。她只好说天气预报有误，千夏也没拆穿，陪她拍了一张长凳的影子。</p>
+<p>第三周刚下课，千夏就把包放在她桌上，说照相馆最近客人少，舅舅让她晚半小时来，问她今天还拍不拍影子。两个人在站台一直坐到五点二十二分。</p>
+<p>这半个钟头里，她们为一条狗争了很久。千夏说它长得像教务处发学生证的那位先生。澄香觉得像财务处的。等狗从电线杆后面转过脸来，千夏又说，啊，是财务处的。</p>
+<p>“对吧。”</p>
+<p>“嗯。教务处那个戴眼镜。”</p>
+<p>车都开出去了，澄香才想起来，财务处那位也戴。</p>
+<p>千夏发来一张照片。澄香这才知道，今天她还真拍了影子。</p>
+<p>画面里是两个人的膝盖。四只鞋挤在同一片树荫底下，千夏的红鞋带几乎碰到了澄香的乐福鞋。</p>
+<figure><button><img src="../april-2.png" width="1216" height="832" loading="lazy" alt="插图 02 · 六月的树荫"></button></figure>
+<p>她记得太阳晒到鞋尖的时候，自己往千夏那边挪了一点。原来挪了这么多。</p>
+<p>她把照片设成手机锁屏。回家之前，又换回了系统自带的海浪。</p>
+</section>
+<section id="chapter-5"><h2>第五章　请替我挑一个<small>六月下旬 · 梅雨</small></h2>
+<p>校刊编辑约她们补写一段作者介绍，每人八十字，附一张生活照。澄香在电脑前花了二十分钟，把两千多字的报告缩成九百字。轮到“最近热衷的事”，她起身去把阳台上晾不干的衣服一件件挪进浴室，回来时，光标还在原处闪。</p>
+<p>她很久没填过这种没有计分办法的表格。升学模拟面试时她说爱读书，老师教过要准备三本能谈出社会意义的书。她做到了，书也确实读得津津有味。可最近两个月她借过十四本书，十一本是老师的推荐书目，两本是替同学借的。剩下的一本是讲怎样挑选一双合脚的皮鞋，母亲要换工作鞋，她想帮忙看看。</p>
+<p>她把几张照片发给千夏，请她替自己挑一个看起来比较像本人的。千夏选了在理发店找到河童那天拍的照片。澄香弯着腰，伸长脖子，嘴巴张得很圆，鼻尖几乎碰到相框。她嫌难看，最终交了一张高中毕业旅行的半身照。爱好一栏写“散步，喜欢留意街道上细小的变化”。</p>
+<p>收到样刊，千夏把这句念了两遍，说：“原来你真喜欢散步啊。那我就敢约你了。”</p>
+<p>千夏想从学校沿着废弃的引水渠一直走到它消失的地方。澄香马上查路线，算出全程十一公里，顺手列了沿途的厕所、便利店和三处适合躲雨的屋檐。千夏回了一个跪地膜拜的贴图。</p>
+<p>临睡前澄香在电脑上建了张表，头一行写上“散步”。她决定用暑假弄清楚自己究竟喜欢什么。为了公平，每一项都留了三次尝试的机会，满分五颗星，取平均值。</p>
+<p>她在书店买了三本教人如何做自己的书。一本已经读完，另外两本分别读到第四章和第七章。黄色荧光笔用来标出值得记住的句子，粉色标出明天就可以着手做的事。</p>
+<p>星期天晚上，澄香洗完澡，上床读了几页，困得眼睛发酸。翻到扉页一看，今天原该读到第九章。</p>
+<p>她关了灯，心里很难过。好好的一个星期天，又给她荒废了。</p>
+</section>
+<section id="chapter-6"><h2>第六章　水渠到这里为止<small>七月 · 放晴的星期天</small></h2>
+<p>第一次散步，澄香六点起床做了鸡蛋三明治。千夏迟到二十三分钟，穿着一双刚买的硬底凉鞋，走到第三公里，后跟已经破了皮。澄香拿出创可贴，提议搭一小段巴士。千夏觉得搭车就不知道渠水在哪里拐了弯。澄香陪她继续走，心里却越来越烦，尤其讨厌每经过一座小桥，千夏都要趴下来看一看桥洞里有没有鱼。</p>
+<p>走到第七座桥，她故意没有提醒千夏，桥栏上刚刷了油漆。等看见千夏把袖子搭上去，她才慌忙去拉。幸好油漆已经干了。后半程她一直抢着背千夏的包。</p>
+<p>水渠最终钻进一间大型洗衣店背后的水泥管。她们在店里换了一百日元硬币，把被阵雨打湿的薄外套丢进烘干机。千夏靠在长椅上睡着了，头一点点往下滑。澄香把自己的肩膀往低处送了送。玻璃门外，汽车每拐过一次弯，车灯就从两人脚边扫过去。她觉得今天最好的时候终于来了。</p>
+<figure><button><img src="../april-3.png" width="1216" height="832" loading="lazy" alt="插图 03 · 洗衣店的雨窗"></button></figure>
+<p>烘干机快停了。澄香记得投币口上写着，追加一百日元，可以延长十分钟。她一边肩膀动弹不得，歪着身子摸索了半天，终于把硬币塞了进去。</p>
+<p>正对面那台响了三声，停了。隔壁一只空滚筒缓缓转起来。</p>
+<p>千夏动了一下。澄香屏住气。过了一会儿，肩膀上那点重量又一点一点落了回来。</p>
+<p>回程千夏问她还愿不愿意一起走下一条水渠。她答应得很快。当天夜里，她给散步打了五颗星。洗澡时想起自己盼着千夏沾一袖子油漆的那几秒，又把星星减到两颗。</p>
+<p>周末，她照原路线独自走了一次。走到第一座桥就掉头了。她在洗衣店对面的自动贩卖机买了瓶汽水，坐在路沿慢慢喝完，终于给表格另加了一栏，叫“和谁”。这一栏还没来得及填，千夏的消息到了。她问澄香，上回睡着时有没有流口水。</p>
+</section>
+<section id="chapter-7"><h2>第七章　优秀毕业生的一天<small>七月下旬 · 考试周</small></h2>
+<p>高中班主任请澄香回校，给低年级的学生讲讲时间管理。她把高三的作息画成彩色的圆饼图，连早上吹头发时练英语听力的八分钟也算了进去。</p>
+<p>“藤井同学高中三年，年级排名从来没掉出过前五。”</p>
+<p>前排有个男生小声说了句“好强”。澄香谦虚地低下头。</p>
+<p>接下来该讲文化祭了。高二那年，她当执行委员，忙得每天最后一个离校，还拿了全校英语演讲比赛的第一名。班主任每逢介绍她，讲到这里总要停一停，好让底下的人算一算，这两件事刚巧赶在同一个星期。</p>
+<p>“那么，下面就请藤井同学来讲。”</p>
+<p>掌声响起来。澄香有点失望。</p>
+<p>她讲到时间分配，特地把话题绕回了高二。说到“碰巧又是英语演讲比赛”时，老师在旁边想起来似的插了一句：“对了，那次你还拿了第一吧？”</p>
+<p>“啊，是的。”她说。</p>
+<p>自由提问时，一个女生等到别人都走了，才来问她：“学姐，你一直这么忙，什么时候会想以后要做什么呢？”</p>
+<p>澄香说可以利用通学时间，也可以借学校的职业体验活动多接触几种工作。女生点点头，把笔记本合上，又说自己有时候觉得，只要每天还有卷子没做完，就可以不用想这件事了。她说得很轻松，像在庆幸今天社团活动因为下雨取消了。</p>
+<p>回去的电车上，澄香把高三那张圆饼图翻出来。十二月有一天，模拟考试因大雪临时取消，她在起居室里走来走去，最后把弟弟小学以来所有的奖状按年份装进透明袋。那天弟弟问她考上大学准备干什么。她很开心地说，到时候想干什么就干什么。</p>
+<p>现在她已经考完一百多天了。</p>
+<p>期末最后一门考完，同学们约着去唱歌。澄香负责订包间、核对优惠券，给晚到的人发定位。轮到她点歌，大家都等着，她选了一首高中毕业典礼上全年级一起唱过的合唱曲。前奏一响，全包间都笑了。她也笑，举着麦克风从头唱到尾，唱的始终是自己当年分到的低声部。</p>
+<p>散场后，千夏在车站哼起那首歌的主旋律。澄香很自然地接上和声。千夏忽然停了，想听她单独唱。她唱了两小节便找不到调，两个人只好从第一句重新开始。一直唱到各自的站台，中间隔着两条铁轨，谁也听不见谁了。</p>
+</section>
+<section id="chapter-8"><h2>第八章　橱窗里的夏天<small>八月 · 暑假</small></h2>
+<p>八月，澄香去学做陶器。老师夸她捏的碗壁厚薄均匀，她当场续报了三节。回家路上，光是想到下星期又得把手伸进那团湿泥里，她就忍不住把手指往裙子上擦。</p>
+<p>她倒喜欢去儿童活动室。那个总把算式挤到纸边的男孩，听她的，把方格本横过来用，终于写完了一整道长除法。男孩跑去玩躲避球了。澄香独自坐在矮桌前，把那道题从头到尾又看了一遍。</p>
+<p>八月中旬，千夏要留守照相馆，把积了几年的样片从橱窗里撤下来。澄香去帮忙。橱窗里有个缺了两颗门牙的小姑娘，穿着七五三的和服，手里死死攥着一只塑料恐龙。澄香一眼就认出是千夏。千夏说母亲每年都催舅舅撤掉这张，舅舅舍不得，说这是店里唯一一个笑得看得见嗓子眼的小孩。</p>
+<p>千夏拆相框很快，每拆完一只，就把四颗小螺丝扫进一个空胶卷盒里。她说等攒够钱就去考驾照，想赶在明年春天以前考出来。</p>
+<p>“我有时候挺羡慕你的。”澄香说。</p>
+<p>“羡慕我什么？”</p>
+<p>“你好像一直都知道自己想做什么。”</p>
+<p>千夏数了数手心里的螺丝，又数了一遍。</p>
+<p>“我妈说，拿了驾照就能替舅舅去幼儿园送照片。驾校的钱她出一半。”</p>
+<p>“那你想去送照片吗？”</p>
+<p>“不想。那家幼儿园门口的路窄死了。”</p>
+<p>她把相框翻了个面，拿袖口擦掉玻璃上的指印。</p>
+<p>“我连大学都是挑离家近的报的。我妈拿圆规在地图上画了个圈。你知道吗，澄香，我一直觉得，像你这样的人，将来一定会过得很好。”</p>
+<p>澄香握着一叠刚取下来的照片，等她往下说。千夏却把手伸到她膝盖底下，摸出一颗滚丢的螺丝，高兴地说，齐了。</p>
+<p>两人翻到一叠本地商店联办的郊游纪念照。冬天的河滩上，几十个人裹着被子躺成一排，画面上方一片漆黑。千夏认得那地方，在青梅线沿线，旧采石场下游，附近有座很矮的白桥。她小时候跟舅舅去过，冻得把暖宝宝贴在了耳朵上。</p>
+<p>照片背面写着“十二月十四日，双子座流星雨观望会”。澄香问，怎么连一颗星都没拍到。千夏说舅舅那天光顾着给人拍照，等他把相机对准天空，镜头上全是自己呼出来的白气。</p>
+<p>澄香把照片翻回来。最边上有个老太太戴着毛线帽，旁人都在看天，她朝镜头举着一只剥了一半的橘子。澄香问那条河离车站远不远。</p>
+</section>
+<section id="chapter-9"><h2>第九章　两个人的十二月<small>八月末 · 河边</small></h2>
+<p>八月最后一个星期，照相馆换橱窗的活终于做完。千夏拿到工钱，请澄香去白桥附近吃有名的荞麦面。店门贴着临时休业的纸条，她们只好在车站前买两份炒面面包，一路吃到河边。桥下游有一片低缓的草坡，沿坡往上是市民会馆和旧网球场。千夏找到了从前躺过的地方，两人并排躺下，过了一会儿，又因为蚂蚁全都爬了起来。</p>
+<p>澄香查到今年双子座流星雨的极大期恰逢十二月十四日。她第一次知道，流星会在每年差不多的日子回来。她以前一直以为看见一颗就跟捡到钱一样，除了走运，没什么别的办法。</p>
+<p>千夏说，到时候再来一次吧，带上野餐垫和热汤。澄香掏出手账，刚想写下两个人的名字，千夏又补了一句，得看那天照相馆忙不忙，年底冲印贺年卡，一家人经常要干到半夜。澄香便只在日期旁边画了一把很小的汤勺。</p>
+<p>回程她们在列车上分一副有线耳机。千夏的左耳机接触不良，要把线绕在食指上，找准一个角度才能听见。澄香替她捏着线，千夏的手就一直搭在她手上。隧道里车窗变黑，澄香看见玻璃上两个靠在一起的脑袋。她悄悄把视线移向千夏的倒影，刚好碰见对方也在看她。</p>
+<p>她想问一件事。去年冬天千夏有没有和谁来过这里？问出口的却是汤里放不放洋葱。</p>
+<p>晚上她给自己存了一条从学校到白桥的路线。又看了几篇观星记录，有人等到后半夜，有人八点多就看见了很亮的一颗。她把那张没有星星的照片要了过来，裁成手机屏幕的大小。这一回，她让它在锁屏上留了很久。</p>
+</section>
+<section id="chapter-10"><h2>第十章　她替她填好的表<small>九月下旬 · 秋学期开课</small></h2>
+<p>秋学期，澄香选了周一第六节的社会调查实务。上课时间从傍晚六点二十分到七点五十分。任课老师是她喜欢的那位基础演习课老师，课堂上可以用真实的访谈资料练习整理口述记录。她很期待这门课，直到把课表抄进手账，发现十二月十四日也是周一。</p>
+<p>她在汤勺旁边用铅笔记了个小小的问号。下课赶过去，换两次车，走到河边就快十点了。回程还要赶末班车。她暂时把这页翻了过去。夹在学生手册里的蓝卡滑了出来。她把卡片当作书签，夹进了手账的十二月。</p>
+<p>同一周，校刊打算趁十一月大学祭办一场小展览，邀请她和千夏把车站观察扩展成一张可以带走的散步地图。澄香想象着那只穿西装的河童印在折页上，头一回在收到一项邀请时，来不及去想它对履历有什么用。她马上回信答应，填了两个人的名字，把千夏列为插画负责人。</p>
+<p>千夏那天下午正在照相馆帮客人补拍证件照，晚上十一点才看到消息。她回了句“我得画多少张呀”。澄香以为她嫌累，连夜把十二幅削到六幅，又把能描的建筑轮廓全部描好。第二天，千夏看着那一叠硫酸纸，隔了好一会儿才说：“要不然，画的人也写你的名字吧。”</p>
+<p>澄香以为她在客气，一再保证自己不会抢署名。千夏终于说，十月底她要考驾照，空出来的周末早就和妹妹约好去看乐队。她上学期只画了一张站台图，怎么突然成了什么插画负责人？</p>
+<p>两人正站在熟悉的岔路口。千夏把硫酸纸卷好，塞回澄香的手提袋。澄香一路跟她走到南门，想着怎么补救。车来了，千夏第一次没有同她挥手。澄香低头一看，发现自己手里还举着替她买的栗子面包。</p>
+</section>
+<section id="chapter-11"><h2>第十一章　她其实早就知道<small>十月上旬 · 第二个星期三</small></h2>
+<p>澄香向编辑说明是自己没事先问过搭档，撤掉千夏的名字，决定独自把地图缩小成站台附近的一条街。她发去一段很长的道歉，列明修改后的安排，末尾说如果以后千夏需要，她也可以帮忙照看妹妹。千夏回得很快：“我妹妹十六岁了。”</p>
+<p>第二个星期三，两人终于又在同一张长凳上坐下。千夏说自己最生气的是，看到报名表的一瞬间，竟然真的开始算，要是取消和妹妹的约定，六张图能不能赶得完。她知道澄香为她绕了多少路，补了多少课上的笔记，自己连一次忙都不肯帮，显得很小气。</p>
+<p>澄香急着说那些全是自愿的。千夏问：“走水渠那天也是吗？”</p>
+<p>原来千夏早就看见她在第七座桥前翻白眼。她还记得自己问要不要歇一会儿，澄香说不用，结果接下来两公里，谁一开口她都只说“嗯”。千夏一路在想自己到底做错了什么。后来洗衣店里，她有好几分钟都是装睡，怕醒来又得找话讲。</p>
+<p>澄香最舍不得给别人看的那十分钟，忽然有了另一个版本。她很想问，烘干机响的时候你醒着吗？可她实在害怕知道答案。她说：“那你也可以早点告诉我啊。”</p>
+<p>千夏嗯了一声。两个人都没有再说话。四点五十二分那班车刚拐过街角，千夏就提起包，走出几步又折回来，说：“还有，我有时候也想吃柠檬的。”</p>
+<p>那天澄香绕去面包店，把栗子和柠檬各买一只。她在家把两只都切开，交替着各吃了几口。弟弟路过厨房，指着剩下的问她还要哪半个。她说等等，自己还在吃。弟弟很莫名其妙，拉开冰箱，取走了一杯布丁。</p>
+<p>她嚼着面包慢慢哭起来。弟弟退回来，以为那杯布丁是她留着要吃的，把已经舔过的盖子小心翼翼地扣回了原处。</p>
+</section>
+<section id="chapter-12"><h2>第十二章　最远的一次散步<small>十月下旬 · 一个人做地图</small></h2>
+<p>接下来的三个星期三，澄香都走北门。她依然会在四点五十二分左右看一眼手机。千夏偶尔发来公共课临时换教室的通知，澄香回“收到，谢谢”，两个人的聊天记录忽然很像她同英语助教的往来。</p>
+<p>她开始一个人跑商店街。地图上原定标出七处值得参观的老店，实际走下来，最吸引她的却是些难以解释的地方。干洗店外一只知道往来行人会替它开门的猫，牙科诊所二楼一扇恰好能把晚霞反射到鱼店水箱里的小窗。还有天桥最上面一级台阶，站在那里可以看见两座很远的楼之间，一列只有两节车厢露在外面的电车，一天里反复横过同一条窄缝。</p>
+<p>为了弄清那列电车几点经过，她在天桥上站了四十分钟，错过超市鸡蛋特卖。回家挨了母亲几句抱怨，她主动掏出差价补进买菜的零钱罐。母亲啼笑皆非，叫她把钱拿走，明天记得去买就行。</p>
+<p>夜里整理手绘稿，澄香发现自己这一个月走的路，早就超过了夏天那条水渠。她从抽屉里找出打分表，想把散步改回五颗星，又觉得留着那个两颗星的星期天也挺好。直到现在，她还是不愿意再走一次十一公里。</p>
+<p>送印前，编辑建议她删去等电车的部分，理由是游客未必肯花那么久。她打好“明白了”，准备发送时，忽然很舍不得那条只有指甲宽的缝。她合上电脑，刷完牙再回来，提出把它印在折页背面，旁边写上三班车经过的时间，愿意等的人可以自己去等。</p>
+<p>编辑第二天回了一个“行”。澄香反复读了几遍，颇有点失落。她预备在对方坚持删稿时说的那一大段话，一句也没用上。</p>
+</section>
+<section id="chapter-13"><h2>第十三章　四点十二分的电车<small>十一月上旬 · 大学祭</small></h2>
+<p>大学祭第二天，澄香负责在校刊摊位上发地图。最先拿走折页的是个来找洗手间的父亲，第二个拿它垫了炒面盒。澄香起初还能笑，到中午，她已经偷偷把剩下的一半收进纸箱，打算等真正感兴趣的人来问。</p>
+<p>下午三点多，一个系着红鞋带的女生蹲下来，从纸箱里抽出一张。千夏和妹妹刚从露天舞台回来，脸颊上各贴着一颗亮片。妹妹拿地图看了一会儿，指着天桥，说快到四点十二分了，现在跑过去还赶得上。姐妹俩一阵风似的走了。澄香没抱多少希望，毕竟她第一次记下时刻是在平日。</p>
+<p>四点十七分，她收到千夏发来的一段视频。两幢楼之间，什么也没有。画外音里妹妹一直在喊“来了来了”，最后开过一辆楼下的搬家卡车。视频快结束时，千夏笑着说：“藤井同学，麻烦把周末的时间也查一下。”</p>
+<p>澄香放了三遍。第四遍她终于听清，在卡车开过之前，千夏小声对妹妹说了一句“她怎么连这种地方都找得到啊”。她把手机凑到耳朵边，专门听了几遍这句话。</p>
+<p>撤摊后，澄香主动问千夏，星期三能不能一起吃晚饭。千夏说星期三要上班，星期四倒是有空。澄香正要答应，想起星期四是儿童活动室那个小男孩第一次自己坐巴士过来，她答应在站口等他。她把这件事告诉千夏。两个人来来回回对了七八条消息，才敲定下周二。</p>
+<p>当天晚上，澄香在手账上写下“和千夏吃饭”。她注意到过去几个月里，自己写过“观察”“补照片”“去照相馆帮忙”，也写过“顺路”。她把笔尖搁在“吃饭”后头，停了几秒，画了一朵小花。</p>
+</section>
+<section id="chapter-14"><h2>第十四章　多坐一班车<small>十一月中旬 · 星期二的晚饭</small></h2>
+<p>晚饭吃的是家庭餐厅的汉堡排。澄香本想把自己这段日子弄明白的事一股脑儿解释给千夏听，开口却先问了句很没出息的话：“你那天到底从什么时候开始装睡的？”</p>
+<p>千夏想了很久，说大约从她把肩膀往下放的时候开始。后来是真的睡着了，再醒来，旁边有台空烘干机在转。她一直觉得那家店有点吓人。澄香把一口玉米汤咽下去，坦白那一百日元是自己投的。</p>
+<p>两个人笑得停不下来。缓过气，澄香承认走水渠那天很烦，烦到有一瞬间盼她弄脏衣服。她也承认，自己喜欢和她一起等车，有时下课前十分钟就已经在想今天能聊什么。替她填报名表的时候，她最先想到的是这样一来，整个十月都有理由去见她。后半句说得太轻，千夏坐到她这边来，让她再说一遍。</p>
+<p>她没有照原样重说，只问：“以后没事也能去等车吗？”</p>
+<p>千夏用吸管戳了戳杯里的冰。</p>
+<p>“那你以后能不能等到五点四十？”</p>
+<p>“你来得及上班吗？”</p>
+<p>“六月底就改六点了。”</p>
+<p>“那你每次坐五点二十二分那班，到了店里干什么？”</p>
+<p>“在暗房外面吃饼干。”</p>
+<p>“吃半个钟头？”</p>
+<p>“有时候也吃点别的。”</p>
+<p>她们挤在同一侧的卡座上，把凉掉的薯条分完。千夏给她看新到手的驾照。照片拍得很凶，千夏却喜欢得很，说明早要自己开车去一趟海边。妹妹想跟着，她没让。</p>
+<p>“你舅舅肯借你车？”</p>
+<p>“嗯。条件是回来顺道去幼儿园送照片。”</p>
+<p>“门口那条路呢？”</p>
+<p>“我停远一点，走过去呗。”</p>
+<p>回家那班车上，澄香收到一张照片。千夏脸上的亮片早已揭掉，颊边留着一点浅浅的印子。她说妹妹又给了她一包，下回要贴在澄香脸上。澄香把照片存了下来，过了两站，又翻出来看了一次。</p>
+</section>
+<section id="chapter-15"><h2>第十五章　汤勺旁边的问号<small>十一月底至十二月十三日</small></h2>
+<p>千夏确定十二月十四日要在照相馆值晚班。她提议寒假再去白桥，冬天总有星星可看。澄香说好，还发去一家元旦期间照常营业的荞麦面店。她把手账摊开，橡皮已经落在那把小汤勺上，擦了一下，又把擦掉的半截勺柄添了回去。</p>
+<p>那以后，她连续好几天在睡前看青梅一带的天气。最初她觉得自己只是遗憾没法和千夏去。可十二月第一个周末，千夏来家里做章鱼烧，两个人在暖桌底下碰着脚，把一部电影从头看到片尾字幕都滚完。送千夏回去以后，她独自在阳台上站了很久，拿手挡住对面公寓走廊的灯，想看看这一天究竟能见到多少颗星。</p>
+<p>弟弟来收他的球袜，问她在看什么。听说有流星雨，他兴致勃勃地问有多少颗，能不能像动画片里那样把天都划白。她查过资料，知道郊外也可能等很久才看得见一颗，老老实实说了。弟弟顿时没了兴趣。她留在阳台上，发现自己一点也没跟着扫兴。</p>
+<p>十二月七日，周一的调查实务已经讲到怎样保留访谈中的沉默。老师放了一段录音，一位经营豆腐店的老人被问到关店那天的心情，沉默了十二秒。澄香以为他要哭了，老人却说，记得那天晚上第一次赶上了五点钟的相扑转播。教室里笑声四起。她很喜欢这堂课，尤其想听下周那位一起经营了四十年豆腐店的妻子怎么说。</p>
+<p>十二月十三日晚，她查完课程要求。明天没有小组任务，缺席会少一次当堂练习的分数，课件可以补看，录音出于受访者的意愿只在教室播放。她把课本放进包里，又装进一张折好的防潮垫。拉链拉不上，她抽掉厚厚的文件夹，把明天要用的几张纸单独夹进书里。</p>
+</section>
+<section id="chapter-16"><h2>第十六章　六点二十分<small>十二月十四日 · 傍晚</small></h2>
+<p>这一天照常开始。澄香在车上背完英语单词，中午把借来的伞还给同学，下午帮老师把分错班级的问卷收回来。她穿了两双袜子，鞋很挤，上楼时有点磨脚。</p>
+<p>下午五点四十分，天已经全黑。她在第六节课的教室里占了个靠过道的位置，照旧把日期和课题写在活页纸的第一行。同桌去买饮料，问要不要给她带一罐热的。她说不用。</p>
+<p>她打开天气预报。青梅，多云，降水概率百分之十。</p>
+<p>铁路公司的运行信息。全线正常。</p>
+<p>学校的教学系统。没有新的休讲通知。</p>
+<p>她把手机扣在桌上。隔了片刻，又拿起来，把页面往下拉了一次。</p>
+<p>有一年，台风快到东京的那天早晨，她跟弟弟并排坐在电视机前，等屏幕上方滚过自己所在的市名。弟弟连书包都没理，她已经穿好了制服，水壶里灌满了茶。母亲过来催，弟弟大声说，姐姐也在等停课。</p>
+<p>她当时气得跟弟弟吵了一架。</p>
+<p>手机振了一下。是千夏。澄香的手指飞快地划开屏幕。</p>
+<p>“这两个红，你觉得哪个印出来比较像过年？”</p>
+<p>两张贺年卡样稿，除了富士山顶那轮太阳颜色深浅有别，其余一模一样。</p>
+<p>她选了左边。千夏回了句“我也觉得”，便没了下文。</p>
+<p>她还在等。仿佛千夏随时会补上一句，舅舅放我出来了，带上你的垫子，快来。</p>
+<p>隔壁教室有人练习吹长笛，同一小节吹到第三遍，终于顺顺当当地接了下去。澄香看了一眼墙上的钟。五点五十七分。</p>
+<p>她把活页纸抽出来。上面工工整整写着“十二月十四日　访谈记录中的沉默（二）”。她沿着日期下面的横线，把纸折了一道，又展开，夹回本子里。</p>
+<p>从前门出去的时候，她照例朝讲台微微鞠了一躬。</p>
+<p>走出几步，她才想起讲台上根本没有人。</p>
+<p>她给同桌发消息，说今晚这节课自己要翘了，靠过道的位置可以让给别人。同桌回了一个睁大眼睛的表情，问她出了什么事。</p>
+<p>澄香走到楼梯转角才回她。</p>
+<p>“我想去看流星雨。”</p>
+<figure><button><img src="../april-4.png" width="1216" height="832" loading="lazy" alt="插图 04 · 六点二十分"></button></figure>
+<p>去车站走北门最近。她这回没有绕路。路上给家里发了地点和预计回程时间，在便利店买了一罐玉米浓汤，又去隔壁药妆店买了暖宝宝。收银员问要贴的还是不贴的，她想起千夏的耳朵，笑了一下，挑了可以握在手里的那种。</p>
+<p>六点二十分，列车正在一段高架上减速。手机弹出上课提醒。澄香的胃往下沉了一下，手指下意识去点乘车软件，查从下一站折返要多久。车门开了又合。她看着站台上卖热饮的红色贩卖机慢慢向后退，直到那一点红光消失在黑暗里。</p>
+</section>
+<section id="chapter-17"><h2>第十七章　再待一会儿<small>十二月十四日 · 双子座流星雨极大期</small></h2>
+<p>七点四十八分，澄香走到白桥。夏天来时两旁茂密的草已经割掉，露出一小段一级一级通往旧球场的台阶。坡上有几拨同来观星的人，一家三口在分保温壶里的热茶。她在离他们稍远、还能听见孩子说话的地方铺开垫子，脱鞋倒出一粒从学校一路跟来的小石子。</p>
+<p>云比预想中厚。她躺了十分钟，后脑勺硌得生疼，翻身把围巾叠起来垫在下面。又过了一阵，孩子嚷着看见了，父亲说那是飞机。她跟着那架飞机看了好久，看它规律地闪一下，再闪一下。等它飞走，这一小片天忽然显得特别空。</p>
+<p>八点十几分，同桌发来一张课堂笔记。豆腐店的妻子说了什么，照片最下面刚好没拍全。她打字想问，手指冻得不听使唤，索性留到明天。出站时她给千夏发过一张站牌的照片。这会儿千夏也发来消息，问白桥那边冷不冷。她拍了一张给千夏，照片上除了桥头一颗模糊的路灯，什么也没有。千夏回她：“看来我舅舅拍得还行。”</p>
+<p>澄香笑出了声。她很希望千夏这时就在旁边，最好还把那包亮片带着。她按住语音键，说了句“下回想跟你一起来”，发完把手机放回大衣内袋。</p>
+<p>九点过后，云散开一些。她正用力拍罐底最后几粒玉米，余光里白了一下。等她抬头，那里只剩几颗彼此隔得很远的星。她不敢肯定。</p>
+<p>又过了好一会儿，这次她正看着。</p>
+<p>一道细细的白光，斜着往下落了一小截，没了。</p>
+<p>她还望着那一小块天，等着底下那半截亮起来。</p>
+<p>原来这么短啊。</p>
+<p>风把空罐子吹倒了，骨碌碌往坡下滚。她赶紧爬起来追，跑出好几步才一脚踩住。直起腰来，鼻涕也流了下来。</p>
+<p>她坐了一个多小时的电车，来回要花一千多日元，没听成豆腐店太太的那段录音。明天同桌要是问她值不值得，她大概得想半天。</p>
+<p>不远处的那家人开始收拾东西。孩子赖在垫子上央求再看一颗。父亲说最后一颗，孩子马上追问，刚才那颗算吗？</p>
+<p>父亲想了想，说，从现在起算。</p>
+<p>澄香看了眼时间。要赶原定的车，现在就该动身了。</p>
+<p>她把空罐装进塑料袋，系紧袋口，卷起垫子的一角。草茎上结了一层细小的水珠，沾湿了她的手掌。</p>
+<p>她想再待一会儿。</p>
+<p>这个念头来得很快。她甚至还没来得及看下一班车是几点。</p>
+<p>下一班晚二十六分钟。来得及换车。</p>
+<p>她给母亲发去新的到站时间，重新铺平垫子。</p>
+<figure><button><img src="../april-5.png" width="1216" height="832" loading="lazy" alt="插图 05 · 再待一会儿"></button></figure>
+<p>收手机时，手账从包里滑出来，摊在十二月那一页。那张浅蓝色的卡片背面朝上，擦过的地方起了一小片毛。澄香用拇指轻轻蹭了蹭。</p>
+<p>四月的食堂门口，那位学姐手里的录音笔差一点就被她拽掉了。</p>
+<p>她还记得学姐夸她，问了一上午，头一个碰到连想都不用想就能回答的人。</p>
+<p>那时候，从学姐问完，到她开口，中间隔了多久呢？</p>
+<p>一秒？</p>
+<p>也许连一秒都没有。</p>
+<p>河对岸有一扇亮着的窗子暗了下去。远处传来电车驶过铁桥的声音，起初很轻，到河中央时，忽然响了起来。</p>
+<p>澄香把围巾叠好，重新垫到脑后。</p>
+<p>这一次，她有很多很多的时间。</p>
+<p>她望着十二月的夜空，轻声问自己。</p>
+<p>“你想活出怎样的人生？”</p>
+</section><div class="end">✦　完　✦</div><footer><a href="../#novels">← 返回书架</a><a href="#top">回到开头 ↑</a></footer></main>
+<dialog id="toc" aria-label="章节目录"><div class="title"><h3>章节目录</h3><button aria-label="关闭目录" data-x>×</button></div><a href="#chapter-1"><span>01</span>收音很好</a>
+<a href="#chapter-2"><span>02</span>过街天桥下面</a>
+<a href="#chapter-3"><span>03</span>柠檬面包</a>
+<a href="#chapter-4"><span>04</span>空下来的一刻钟</a>
+<a href="#chapter-5"><span>05</span>请替我挑一个</a>
+<a href="#chapter-6"><span>06</span>水渠到这里为止</a>
+<a href="#chapter-7"><span>07</span>优秀毕业生的一天</a>
+<a href="#chapter-8"><span>08</span>橱窗里的夏天</a>
+<a href="#chapter-9"><span>09</span>两个人的十二月</a>
+<a href="#chapter-10"><span>10</span>她替她填好的表</a>
+<a href="#chapter-11"><span>11</span>她其实早就知道</a>
+<a href="#chapter-12"><span>12</span>最远的一次散步</a>
+<a href="#chapter-13"><span>13</span>四点十二分的电车</a>
+<a href="#chapter-14"><span>14</span>多坐一班车</a>
+<a href="#chapter-15"><span>15</span>汤勺旁边的问号</a>
+<a href="#chapter-16"><span>16</span>六点二十分</a>
+<a href="#chapter-17"><span>17</span>再待一会儿</a></dialog>
+<dialog id="prefs" aria-label="阅读设置"><div class="title"><h3>阅读设置</h3><button aria-label="关闭设置" data-x>×</button></div>
+<div class="line"><span>字号</span><button id="dec">A−</button><output></output><button id="inc">A+</button></div>
+<div class="line"><span>背景</span><button id="night">夜色</button><button id="day">纸页</button></div></dialog>
+<dialog id="big" aria-label="查看插图"><button aria-label="关闭插图" data-x>×</button><img alt=""></dialog>
+<script>
+const $=s=>document.querySelector(s),all=s=>[...document.querySelectorAll(s)],root=document.documentElement,sections=all('section'),entries=all('#toc a'),marks=all('section h2,section p,section figure');
+const get=k=>{try{return JSON.parse(localStorage.getItem('ate.'+k))}catch{return null}},put=(k,v)=>{try{localStorage.setItem('ate.'+k,JSON.stringify(v))}catch{}};
+const key='book.from-now-on',prev=get(key);
+if(location.protocol==='file:')all('a[href="../#novels"]').forEach(a=>a.setAttribute('href','../index.html#novels'));
+let size=get('type')||19,current=0;
+function prefs(n,light){
+ size=Math.max(15,Math.min(29,n));root.style.setProperty('--font',size+'px');root.classList.toggle('light',light);
+ $('output').textContent=size;$('#inc').disabled=size===29;$('#dec').disabled=size===15;
+ $('#night').setAttribute('aria-pressed',!light);$('#day').setAttribute('aria-pressed',!!light);put('type',size);put('day',light)
+}
+prefs(size,!!get('day'));
+$('#day').onclick=()=>prefs(size,true);$('#night').onclick=()=>prefs(size,false);
+function indexOfTop(arr,y){let low=0,high=arr.length;while(low<high){let n=(low+high)>>1;if(arr[n].getBoundingClientRect().top<=y)low=n+1;else high=n}return Math.max(0,low-1)}
+function locate(){let ch=indexOfTop(sections,155),i=indexOfTop(marks,93),r=marks[i].getBoundingClientRect();return {i,offset:(93-r.top)/Math.max(1,r.height),ch,atTop:sections[ch].getBoundingClientRect().top>=-5}}
+function jump(pos){if(pos.atTop){sections[pos.ch].scrollIntoView();return}let el=marks[pos.i];if(el){let r=el.getBoundingClientRect();scrollBy(0,r.top+pos.offset*r.height-93)}}
+function resize(diff){let p=locate();prefs(size+diff,root.classList.contains('light'));if(scrollY>160)jump(p)}
+$('#dec').onclick=()=>resize(-1);$('#inc').onclick=()=>resize(1);
+$('#list').onclick=()=>{$('#toc').showModal();entries[current].focus({preventScroll:true});entries[current].scrollIntoView({block:'nearest'})};
+$('#settings').onclick=()=>$('#prefs').showModal();
+all('[data-x]').forEach(b=>b.onclick=()=>b.closest('dialog').close());
+all('dialog').forEach(d=>d.onclick=e=>{if(e.target===d){let r=d.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)d.close()}});
+entries.forEach((a,i)=>a.onclick=e=>{e.preventDefault();$('#toc').close();history.pushState(null,'',a.hash);sections[i].scrollIntoView();update()});
+all('figure button').forEach(b=>b.onclick=()=>{let im=b.querySelector('img');$('#big img').src=im.src;$('#big img').alt=im.alt;$('#big').showModal()});$('#big img').onclick=()=>$('#big').close();
+if(prev&&marks[prev.i]&&entries[prev.ch]){let el=$('#resume');el.hidden=false;el.textContent='继续阅读 · '+sections[prev.ch].querySelector('h2').firstChild.textContent;el.onclick=()=>{history.replaceState(null,'','#'+sections[prev.ch].id);el.hidden=true;jump(prev);update()}}
+function save(){if(scrollY>160)put(key,locate())}
+let timer;
+function update(){
+ current=indexOfTop(sections,127);entries.forEach((e,i)=>e.toggleAttribute('aria-current',i===current));
+ $('#now').textContent=scrollY<185?'从现在起算':sections[current].querySelector('h2').firstChild.textContent;
+ $('#track').style.width=Math.min(100,scrollY*100/Math.max(1,root.scrollHeight-innerHeight))+'%';
+ clearTimeout(timer);timer=setTimeout(save,300)
+}
+addEventListener('scroll',update,{passive:true});addEventListener('resize',update);addEventListener('pagehide',save);update()
+</script></body></html>
